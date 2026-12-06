@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" alt="Luigi Marino. Father, powerlifter, developer." width="100%">
 </picture>
 
-I'm an IT specialist at Sensical, a managed service provider in London. I've been in IT for 14 years, most of it looking after Linux servers, and these days I'm the person the support team escalates to when something won't give.
+I'm an IT specialist at Sensical, a managed service provider in London, and the person the support team escalates to when something won't give. I've been in IT for 14 years. Linux servers were a big part of my earlier roles, and I still run them at home in my homelab.
 
 I write code to take repetitive work off people's hands. Most of it is PowerShell and Python, with some C# and C++, and a lot of REST APIs in between.
 
