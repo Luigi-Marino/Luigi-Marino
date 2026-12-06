@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" alt="Luigi Marino. Father, powerlifter, developer." width="100%">
 </picture>
 
-I'm an IT specialist at Sensical, a managed service provider in London, and the person the support team escalates to when something won't give. I've been in IT for 14 years. Linux servers were a big part of my earlier roles, and I still run them at home in my homelab.
+I'm an IT specialist at Sensical, a managed service provider in London, and the person the support team escalates to when something won't give. I've been in IT for 14 years.
 
 I write code to take repetitive work off people's hands. Most of it is PowerShell and Python, with some C# and C++, and a lot of REST APIs in between.
 
@@ -18,7 +18,7 @@ I write code to take repetitive work off people's hands. Most of it is PowerShel
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" alt="What I use: PowerShell, Python, C#, C++, JavaScript, Bash, REST APIs, Claude API, Microsoft 365, Azure, Intune, Dynamics 365, Entra ID, Linux, Docker, Proxmox, VMware vSphere, Apache, Git" width="100%">
+  <img src="assets/skills-light.svg" alt="What I use: PowerShell, Python, C#, C++, JavaScript, Bash, REST APIs, Claude API, Microsoft 365, Azure, Intune, Dynamics 365, Entra ID, Docker, Proxmox, VMware vSphere, Apache, Git" width="100%">
 </picture>
 
 ### Numbers

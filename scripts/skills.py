@@ -9,7 +9,7 @@ THEMES = {"light": ("#f5efe6", "#17111f", "#6a5f70"), "dark": ("#17111f", "#f5ef
 GROUPS = [
     ("Code", "#ff5247", ["PowerShell", "Python", "C#", "C++", "JavaScript", "Bash", "REST APIs", "Claude API"]),
     ("Microsoft and cloud", "#ffb21e", ["Microsoft 365", "Azure", "Intune", "Dynamics 365", "Entra ID"]),
-    ("Infrastructure", "#17c3ad", ["Linux", "Docker", "Proxmox", "VMware vSphere", "Apache", "Git"]),
+    ("Infrastructure", "#17c3ad", ["Docker", "Proxmox", "VMware vSphere", "Apache", "Git"]),
 ]
 SIZE, CH, CGAP, RGAP = 22, 50, 10, 12
 
