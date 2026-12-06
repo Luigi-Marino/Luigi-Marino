@@ -18,7 +18,7 @@ I write code to take repetitive work off people's hands. Most of it is PowerShel
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" alt="What I use: PowerShell, Python, C#, C++, JavaScript, Bash, REST APIs, Claude API, Microsoft 365, Azure, Intune, Dynamics 365, Entra ID, Docker, Proxmox, VMware vSphere, Apache, Git" width="100%">
+  <img src="assets/skills-light.svg" alt="What I use: PowerShell, Python, C#, C++, JavaScript, Bash, REST APIs, Claude API, Microsoft 365, Azure, Intune, Dynamics 365, Entra ID, Linux, Docker, Proxmox, VMware vSphere, Apache, Git" width="100%">
 </picture>
 
 ### Numbers
